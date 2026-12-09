@@ -1,0 +1,214 @@
+.checklist {
+  margin: 1.5rem 0 2rem;
+  border: 1px solid var(--ifm-toc-border-color);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--ifm-background-surface-color);
+}
+
+.summary {
+  padding: 1rem 1rem 1.1rem;
+  background: var(--ifm-background-color);
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+}
+
+.summaryTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  margin: 0 0 0.2rem;
+  font-size: 1.15rem;
+}
+
+.summaryText {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9rem;
+}
+
+.percent {
+  flex: 0 0 auto;
+  font-size: 1.25rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ifm-color-primary);
+}
+
+.progressTrack {
+  height: 9px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--ifm-color-emphasis-200);
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--ifm-color-primary);
+  transition: width 160ms ease;
+}
+
+.stages {
+  padding: 0 1rem;
+}
+
+.stage {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem 0 1.1rem;
+  border: 0;
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+}
+
+.stage:last-child {
+  border-bottom: 0;
+}
+
+.stageTitle {
+  display: flex;
+  width: 100%;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.stageCount {
+  flex: 0 0 auto;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.stageDescription {
+  margin: 0.35rem 0 0.75rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.88rem;
+}
+
+.items {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  min-height: 46px;
+  margin: 0;
+  padding: 0.65rem 0.7rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 400;
+  line-height: 1.45;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.item:active {
+  background: var(--ifm-background-color);
+}
+
+.checkbox {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  margin: 0.05rem 0 0;
+  accent-color: var(--ifm-color-primary);
+  cursor: pointer;
+}
+
+.itemText {
+  min-width: 0;
+}
+
+.itemChecked .itemText {
+  color: var(--ifm-color-emphasis-700);
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border-top: 1px solid var(--ifm-toc-border-color);
+  background: var(--ifm-background-color);
+}
+
+.storageNote {
+  margin: 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.resetButton {
+  flex: 0 0 auto;
+  min-height: 42px;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.resetButton:hover:not(:disabled) {
+  background: var(--ifm-background-surface-color);
+}
+
+.resetButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.storageWarning {
+  margin: 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--ifm-color-warning-dark);
+  border-radius: 8px;
+  color: var(--ifm-font-color-base);
+  font-size: 0.88rem;
+}
+
+.liveMessage {
+  min-height: 0;
+  margin: 0;
+  padding: 0 1rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 480px) {
+  .footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .resetButton {
+    width: 100%;
+  }
+
+  .item {
+    padding: 0.7rem 0.55rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progressFill {
+    transition: none;
+  }
+}
