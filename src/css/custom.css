@@ -52,3 +52,9 @@
   background-color: var(--ifm-hero-background-color);
   color: #E8E6E1;
 }
+
+/* Customise Docusaurus heading permalink icon */
+.hash-link::before {
+  content: '🔗';
+  font-size: calc(1em - 4pt);
+}
