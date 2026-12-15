@@ -54,10 +54,14 @@
 }
 
 /* Customise Docusaurus heading permalink icon */
+.hash-link {
+  font-size: calc(1em - 4pt) !important;
+}
+
 .hash-link::before {
   content: '🔗';
   display: inline-block;
-  font-size: 0.65em;
+  font-size: 1em !important;
   line-height: 1;
-  vertical-align: 0.12em;
+  vertical-align: middle;
 }
