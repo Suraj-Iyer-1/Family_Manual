@@ -8,6 +8,9 @@ description: "A practical Mumbai-focused guide to the immediate steps after a de
 import First24HoursChecklist from '@site/src/components/Checklist';
 
 # The First 24 Hours After a Death in Mumbai
+<p className="mobile-share-hint">
+  On your phone, touch and hold the 🔗 icon beside a heading, then select Copy Link to share that specific section.
+</p>
 
 When someone dies, the person handling the arrangements may suddenly have to make decisions and complete several formalities. This guide is designed for one primary coordinator. It explains the immediate steps, what depends on where the death occurred, and what can wait.
 
