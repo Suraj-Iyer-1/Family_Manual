@@ -65,7 +65,7 @@ const config = {
       },
     ],
   ],
-
+clientModules: ['./src/clientModules/hashLinkTooltip.js'],
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
