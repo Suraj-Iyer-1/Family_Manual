@@ -65,3 +65,19 @@
   line-height: 1;
   vertical-align: middle;
 }
+
+/* Show section-sharing instructions on smaller screens only */
+.mobile-share-hint {
+  display: none;
+}
+
+@media screen and (max-width: 996px) {
+  .mobile-share-hint {
+    display: block;
+    margin-top: -0.25rem;
+    margin-bottom: 1.25rem;
+    color: var(--ifm-color-emphasis-700);
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+}
