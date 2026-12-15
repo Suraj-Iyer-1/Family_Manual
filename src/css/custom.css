@@ -56,5 +56,8 @@
 /* Customise Docusaurus heading permalink icon */
 .hash-link::before {
   content: '🔗';
-  font-size: calc(1em - 4pt);
+  display: inline-block;
+  font-size: 0.65em;
+  line-height: 1;
+  vertical-align: 0.12em;
 }
